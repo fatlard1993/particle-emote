@@ -36,6 +36,16 @@ row would be three identical grey squares.
 
 The mod icon is drawn, and seeded so re-running gives the same scatter.
 
+## Adding an emote
+
+Emotes live in one table in `Emotes.java`, one line each. The grid lays itself out from that table and grows a row when it needs to, and the command's completions come from the same place, so the game side of an emote is one line.
+
+Every particle in it is a `SimpleParticleType` - the kind that needs no extra data - and they are named against the game's own constants rather than looked up by id, so a particle that leaves the game breaks the build rather than the emote.
+
+A new emote's button picture is a second line, in the `ICONS` table of `generate_icons.py`: add it there
+and re-run the script, or the button has no icon. `ITEM_ICONS` in `EmoteMenu.java` is the
+fallback for Pandorical older than 15.17 and defaults to a firework star.
+
 ## What to check by hand
 
 There are no tests, and the parts that only exist at runtime are:

@@ -28,6 +28,8 @@ The key is rebindable in the normal controls screen, under Pandorical, where it 
 
 **Or type it.** `/emote` opens the same grid. `/emote love` skips it and goes straight to the burst, with the twelve names as tab completions - which is the form to put in a command block or a macro.
 
+**Or keep your own.** The twelve are also offered once as a Pandorical action menu called "Emotes", which is yours to put on a key of your choosing and trim down to the four you actually use. Its buttons run the same `/emote` command and wear the same pictures.
+
 ## How A Burst Behaves
 
 **It lasts a second**, thrown a little at a time over twenty ticks rather than all at once. A single puff is over before anyone looks up; a second of it is something a person standing nearby actually sees happen.
@@ -42,15 +44,9 @@ Pandorical is required on the server; the mod will not load without it, because 
 
 **A client without Pandorical sees other people's emotes perfectly** - they are ordinary particles - but has no menu and no key of its own. `/emote love` still works from chat, so the mod is usable from a vanilla client, just not comfortably.
 
-## Adding One
-
-Emotes live in one table in `Emotes.java`, one line each. The grid lays itself out from that table and grows a row when it needs to, and the command's completions come from the same place, so an emote is genuinely one line and not four.
-
-Every particle in it is a `SimpleParticleType` - the kind that needs no extra data - and they are named against the game's own constants rather than looked up by id, so a particle that leaves the game breaks the build rather than the emote.
-
 ## Development
 
-Installing and the icon are in [DEVELOPMENT.md](DEVELOPMENT.md).
+Installing, the icons and adding an emote are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
 ## License
 
