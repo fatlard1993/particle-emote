@@ -4,6 +4,9 @@
 		"For saying yes across a build site without stopping to type."
 	],
 	"versions": {
+		"1.0.9": [
+			"Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
+		],
 		"1.0.8": [
 			"A mod menu icon: steve throwing off a burst of hearts under a row of the emote grid, love hovered.",
 			"Describes itself in one short line of what it adds."
