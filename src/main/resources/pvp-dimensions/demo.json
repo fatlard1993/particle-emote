@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Jester", "disguise": "minecraft:villager" },
     "name": "Particle Emote",
     "icon": "minecraft:firework_star",
     "about": [
