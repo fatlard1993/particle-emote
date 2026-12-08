@@ -1,6 +1,6 @@
 package justfatlard.particle_emote;
 
-import com.mojang.brigadier.arguments.StringArgumentType;
+import net.minecraft.commands.arguments.StringArgument;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -18,6 +18,8 @@ import net.minecraft.server.level.ServerPlayer;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
+import net.minecraft.commands.suggestions.SuggestionProviders;
+import net.minecraft.commands.suggestions.SuggestionContext;
 /**
  * A menu of particles to throw off yourself, and nothing else.
  *
@@ -64,14 +66,12 @@ public class Main implements ModInitializer {
 					return 1;
 				})
 				// Named: for a command block, a macro, or somebody who knows what they want.
-				.then(Commands.argument("emote", StringArgumentType.word())
-					.suggests((context, builder) -> {
-						Emotes.all().keySet().forEach(builder::suggest);
-						return builder.buildFuture();
-					})
+				.then(Commands.argument("emote", StringArgument.word())
+					.suggests(SuggestionProviders.serverOnly((server, context, builder) ->
+						SuggestionContext.suggest(Emotes.all().keySet(), builder)))
 					.executes(context -> {
 						ServerPlayer player = context.getSource().getPlayerOrException();
-						String id = StringArgumentType.getString(context, "emote");
+						String id = StringArgument.getString(context, "emote");
 						Emotes.Emote emote = Emotes.of(id);
 						if (emote == null) {
 							context.getSource().sendFailure(
