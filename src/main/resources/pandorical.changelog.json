@@ -3,6 +3,7 @@
 		"A menu of particles to throw off yourself. Press V, pick one, and everybody nearby sees it.",
 		"For saying yes across a build site without stopping to type."
 	],
+	"group": "Together",
 	"versions": {
 		"1.0.11": [
 			"Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."

@@ -6,8 +6,6 @@ A menu of particles to throw off yourself. Press **V**, pick one, and everybody 
 
 Multiplayer has chat for what you mean and no way at all to say it without stopping to type. Say "yes" across a build site, cheer somebody's redstone, or be visibly cross about a creeper, without taking your hand off the mouse.
 
-Server-side. There are no items, no blocks, no recipes and no art: the grid is a Pandorical screen described to the client, and every particle is one the game already knows how to draw.
-
 ## The Twelve
 
 | | | | |
@@ -18,7 +16,7 @@ Server-side. There are no items, no blocks, no recipes and no art: the grid is a
 
 Chosen for what they read as rather than for what they are. Nobody thinks "angry villager particle", they think the other player is cross with them - and everything in the list had to be legible at a distance, over a shoulder, with no text beside it.
 
-**Every button wears the particle it throws.** Not a drawn approximation of it: the game states which textures a particle is made of, and the icons are taken straight from there at build time. So the heart on the button is the heart you throw, and an emote whose particle Mojang restyles restyles with it. The name is in the tooltip, for the ones where a grey cloud needs saying out loud.
+**Every button wears the particle it throws.** Not a drawn approximation of it: the icons are the game's own particle textures, so the heart on the button is the heart you throw, and an emote whose particle Mojang restyles restyles with it. The name is in the tooltip, for the ones where a grey cloud needs saying out loud.
 
 ## Using It
 
@@ -38,16 +36,20 @@ The key is rebindable in the normal controls screen, under Pandorical, where it 
 
 **One at a time.** Emoting again replaces the burst you were already running rather than stacking on it, so leaning on the key cannot turn one player into a fountain the server has to send to everybody in render distance.
 
-## Pandorical
+## For server owners
+
+### Pandorical
+
+Server-side. There are no items, no blocks, no recipes and no art: the grid is a Pandorical screen described to the client, and every particle is one the game already knows how to draw.
 
 Pandorical is required on the server; the mod will not load without it, because the grid and the keybind are both Pandorical's.
 
 **A client without Pandorical sees other people's emotes perfectly** - they are ordinary particles - but has no menu and no key of its own. `/emote love` still works from chat, so the mod is usable from a vanilla client, just not comfortably.
 
-## Development
+### Development
 
 Installing, the icons and adding an emote are in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
