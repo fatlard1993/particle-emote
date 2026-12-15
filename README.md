@@ -14,7 +14,7 @@ Multiplayer has chat for what you mean and no way at all to say it without stopp
 | **Party** totem confetti | **Magic** enchanting glyphs | **Spark** electric | **Boom** explosion |
 | **Fire** flames | **Smoke** smoke | **Snow** snowflakes | **Poof** cloud |
 
-Chosen for what they read as rather than for what they are. Nobody thinks "angry villager particle", they think the other player is cross with them - and everything in the list had to be legible at a distance, over a shoulder, with no text beside it.
+Chosen for what they read as rather than for what they are. Nobody thinks "angry villager particle", they think the other player is cross with them, and everything in the list had to be legible at a distance, over a shoulder, with no text beside it.
 
 **Every button wears the particle it throws.** Not a drawn approximation of it: the icons are the game's own particle textures, so the heart on the button is the heart you throw, and an emote whose particle Mojang restyles restyles with it. The name is in the tooltip, for the ones where a grey cloud needs saying out loud.
 
@@ -24,7 +24,7 @@ Chosen for what they read as rather than for what they are. Nobody thinks "angry
 
 The key is rebindable in the normal controls screen, under Pandorical, where it shows up as "Emote menu". It is bound to V on first join and your own change sticks after that.
 
-**Or type it.** `/emote` opens the same grid. `/emote love` skips it and goes straight to the burst, with the twelve names as tab completions - which is the form to put in a command block or a macro.
+**Or type it.** `/emote` opens the same grid. `/emote love` skips it and goes straight to the burst, with the twelve names as tab completions, which is the form to put in a command block or a macro.
 
 **Or keep your own.** The twelve are also offered once as a Pandorical action menu called "Emotes", which is yours to put on a key of your choosing and trim down to the four you actually use. Its buttons run the same `/emote` command and wear the same pictures.
 
@@ -44,7 +44,7 @@ Server-side. There are no items, no blocks, no recipes and no art: the grid is a
 
 Pandorical is required on the server; the mod will not load without it, because the grid and the keybind are both Pandorical's.
 
-**A client without Pandorical sees other people's emotes perfectly** - they are ordinary particles - but has no menu and no key of its own. `/emote love` still works from chat, so the mod is usable from a vanilla client, just not comfortably.
+**A client without Pandorical sees other people's emotes perfectly** (they are ordinary particles), but has no menu and no key of its own. `/emote love` still works from chat, so the mod is usable from a vanilla client, just not comfortably.
 
 ### Development
 
