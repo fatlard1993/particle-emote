@@ -11,14 +11,8 @@
 		"1.0.10": [
 			"The demo's guide is Jester as a villager, where npcd is installed."
 		],
-		"1.0.8": [
-			"A mod menu icon: steve throwing off a burst of hearts under a row of the emote grid, love hovered."
-		],
 		"1.0.7": [
 			"A demo to play in PvP Dimensions' onboarding."
-		],
-		"1.0.4": [
-			"Works with Pandorical as old as 15.13.0. Before 15.17 the emote menu's buttons wear an item instead of the particle."
 		],
 		"1.0.3": [
 			"The Emotes action menu shows each emote's particle on its button, as the emote grid does, instead of an item."
