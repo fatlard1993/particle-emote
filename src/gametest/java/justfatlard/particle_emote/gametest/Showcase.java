@@ -62,14 +62,19 @@ public final class Showcase implements FabricClientGameTest {
 			try {
 				Pictures.settle(context, connection);
 				as(server, connection, "emote love");
-				// A few frames as the hearts rise and spread, to choose the one that shows both.
+				// A few frames as the hearts rise and spread, to choose the one that shows both. The
+				// last, once they have, is the readme's love; the rest stay in the run folder.
 				int waited = 0;
 				for (int at : new int[] {6, 12, 18, 26}) {
 					context.waitTicks(at - waited);
 					waited = at;
-					String name = "love-" + at;
-					keep(context.takeScreenshot(TestScreenshotOptions.of(name)
-						.withSize(Pictures.WIDTH, Pictures.HEIGHT).disableCounterPrefix()), name);
+					if (at == 26) {
+						keep(context.takeScreenshot(TestScreenshotOptions.of("love")
+							.withSize(Pictures.WIDTH, Pictures.HEIGHT).disableCounterPrefix()), "love");
+					} else {
+						context.takeScreenshot(TestScreenshotOptions.of("love-" + at)
+							.withSize(Pictures.WIDTH, Pictures.HEIGHT).disableCounterPrefix());
+					}
 				}
 			} finally {
 				context.runOnClient(client -> client.options.setCameraType(CameraType.FIRST_PERSON));
