@@ -4,11 +4,11 @@
 
 A menu of particles to throw off yourself. Press **V**, pick one, and everybody nearby sees it.
 
-## What This Mod Does
+## What this mod does
 
 Multiplayer has chat for what you mean and no way at all to say it without stopping to type. Say "yes" across a build site, cheer somebody's redstone, or be visibly cross about a creeper, without taking your hand off the mouse.
 
-## The Twelve
+## The twelve
 
 | | | | |
 |---|---|---|---|
@@ -20,7 +20,7 @@ Chosen for what they read as rather than for what they are. Nobody thinks "angry
 
 **Every button wears the particle it throws.** Not a drawn approximation of it: the icons are the game's own particle textures, so the heart on the button is the heart you throw, and an emote whose particle Mojang restyles restyles with it. The name is in the tooltip, for the ones where a grey cloud needs saying out loud.
 
-## Using It
+## Using it
 
 **Press V.** The grid opens, you press one, it closes, the burst happens. One keystroke in and one click out, because an emote you have to think about is an emote nobody sends.
 
@@ -30,7 +30,7 @@ The key is rebindable in the normal controls screen, under Pandorical, where it 
 
 **Or keep your own.** The twelve are also offered once as a Pandorical action menu called "Emotes", which is yours to put on a key of your choosing and trim down to the four you actually use. Its buttons run the same `/emote` command and wear the same pictures.
 
-## How A Burst Behaves
+## How a burst behaves
 
 **It lasts a second**, thrown a little at a time over twenty ticks rather than all at once. A single puff is over before anyone looks up; a second of it is something a person standing nearby actually sees happen.
 
@@ -42,7 +42,7 @@ The key is rebindable in the normal controls screen, under Pandorical, where it 
 
 ### Pandorical
 
-Server-side. There are no items, no blocks, no recipes and no art: the grid is a Pandorical screen described to the client, and every particle is one the game already knows how to draw.
+Server-side, with [Fabric API](https://modrinth.com/mod/fabric-api) and [Pandorical](https://github.com/fatlard1993/pandorical) beside it. There are no items, no blocks, no recipes and no art: the grid is a Pandorical screen described to the client, and every particle is one the game already knows how to draw.
 
 Pandorical is required on the server; the mod will not load without it, because the grid and the keybind are both Pandorical's.
 
