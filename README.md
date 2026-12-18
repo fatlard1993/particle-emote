@@ -4,6 +4,8 @@
 
 A menu of particles to throw off yourself. Press **V**, pick one, and everybody nearby sees it.
 
+![A player standing on a grassy hillside with a burst of red hearts rising off their head](screenshots/love.jpg)
+
 ## What this mod does
 
 Multiplayer has chat for what you mean and no way at all to say it without stopping to type. Say "yes" across a build site, cheer somebody's redstone, or be visibly cross about a creeper, without taking your hand off the mouse.
@@ -23,6 +25,8 @@ Chosen for what they read as rather than for what they are. Nobody thinks "angry
 ## Using it
 
 **Press V.** The grid opens, you press one, it closes, the burst happens. One keystroke in and one click out, because an emote you have to think about is an emote nobody sends.
+
+![The emote grid: twelve buttons in three rows, each showing its own particle, a heart, a green sparkle, an angry puff, a music note, a totem star, an enchanting glyph, an electric spark, an explosion, a flame, smoke, a snowflake and a cloud](screenshots/menu.jpg)
 
 The key is rebindable in the normal controls screen, under Pandorical, where it shows up as "Emote menu". It is bound to V on first join and your own change sticks after that.
 
